@@ -1,0 +1,164 @@
+.ball-input {
+  background: white;
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.ball-input h3 {
+  color: #2e747b;
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.runs-section {
+  margin-bottom: 20px;
+}
+
+.runs-section label {
+  display: block;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 10px;
+  font-size: 0.95rem;
+}
+
+.run-buttons {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 10px;
+}
+
+.run-btn {
+  padding: 15px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  border: 2px solid #e0e0e0;
+  background: white;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.run-btn:hover {
+  background: #f5f5f5;
+  transform: translateY(-2px);
+}
+
+.run-btn.active {
+  background: #4caf50;
+  color: white;
+  border-color: #4caf50;
+}
+
+.special-buttons {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.wicket-btn, .extra-btn {
+  padding: 15px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.wicket-btn {
+  background: #ff4757;
+  color: white;
+}
+
+.wicket-btn.active {
+  background: #c0392b;
+  box-shadow: 0 0 0 3px rgba(255, 71, 87, 0.3);
+}
+
+.extra-btn {
+  background: #ffa502;
+  color: white;
+}
+
+.extra-btn.active {
+  background: #d35400;
+  box-shadow: 0 0 0 3px rgba(255, 165, 2, 0.3);
+}
+
+.extra-type {
+  margin-bottom: 20px;
+  padding: 15px;
+  background: #f8f9fa;
+  border-radius: 12px;
+}
+
+.extra-type select {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 1rem;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+.extra-runs {
+  margin-top: 10px;
+}
+
+.extra-runs label {
+  display: inline-block;
+  margin-right: 10px;
+  font-weight: 500;
+}
+
+.extra-runs input {
+  width: 80px;
+  padding: 8px;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 15px;
+  background: linear-gradient(135deg, #1a472a, #2e7d32);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.submit-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.submit-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+@media (max-width: 768px) {
+  .run-buttons {
+    gap: 8px;
+  }
+  
+  .run-btn {
+    padding: 10px;
+    font-size: 1rem;
+  }
+  
+  .wicket-btn, .extra-btn {
+    padding: 12px;
+    font-size: 1rem;
+  }
+}
